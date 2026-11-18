@@ -1,14 +1,25 @@
 "use client";
-import { ReactNode, useRef } from "react";
+import { ReactNode, Ref, useImperativeHandle, useRef } from "react";
+
+export interface DialogActions {
+  open: () => void;
+  close: () => void;
+}
 
 interface DialogProps {
   trigger: ReactNode;
   children?: ReactNode;
-  title?: string;
   onClose?: () => void;
+  ref: Ref<DialogActions>;
 }
+
 export default function Dialog(dialog: DialogProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  useImperativeHandle(dialog.ref, () => ({
+    open: () => dialogRef.current?.showModal(),
+    close: () => dialogRef.current?.close(),
+  }));
+
   return (
     <>
       <span onClick={() => dialogRef.current?.showModal()}>{dialog.trigger}</span>
@@ -23,7 +34,6 @@ export default function Dialog(dialog: DialogProps) {
         >
           x
         </button>
-        {dialog.title && <h2 className="text-2xl">{dialog.title}</h2>}
         {dialog.children}
       </dialog>
     </>
