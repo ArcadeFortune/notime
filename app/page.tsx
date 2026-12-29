@@ -35,7 +35,7 @@ export default function Home() {
         <main>
           <div className="p-4 rounded border border-gray-300 shadow-sm">
             <h2 className="text-xl font-bold">New game released</h2>
-            <span>Lorem Ipsum</span>
+            <span>Lorem Ipsum.</span>
           </div>
         </main>
       </div>
