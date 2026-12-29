@@ -1,5 +1,13 @@
 # NotiMe
 
+A browser-based dashboard for personal, configurable notifications.
+
+## Product documentation
+
+Start with [the product vision](documentation/idea.md), then read [features and open decisions](documentation/features.md). The [original layout sketch](documentation/main.png) illustrates the dashboard direction.
+
+The app is an early prototype. The documentation distinguishes intended behavior from recommendations and decisions that still need confirmation.
+
 ## Developing
 
 ```bash

@@ -1,7 +1,7 @@
 "use client";
 
 import Dialog, { DialogActions } from "@/components/dialog";
-import { Button } from "@/components/button";
+import { Button } from "@/components/base/base-button";
 import { useActionState, useEffect, useRef, useState } from "react";
 import { createTask } from "@/api/actions/tasks";
 import { ServerActionFormState } from "@/types/actions";
